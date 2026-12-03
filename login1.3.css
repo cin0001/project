@@ -1,0 +1,138 @@
+
+/* GENERAL PAGE */
+body {
+    background-image: url('login1.jpg');
+    background-size: cover;
+    background-position: center 70%;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar {
+    background-color: #0B2039 !important;
+    padding: 15px 0;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* BACK TO HOME */
+.backhome {
+    color: #FFFFFF !important;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.backhome:hover {
+    color: #E8945E !important;
+}
+
+/* BRAND */
+.navbar-brand {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+/* LOGO */
+.navbar-brand img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.bname {
+    margin-left: 0;
+}
+
+
+/* LOGIN CARD */
+.dacard {
+    width: 100%;
+    max-width: 450px;
+    border: none;
+    border-radius: 15px;
+    padding: 35px !important;
+    background-color: white;
+}
+
+.dacard h2 {
+    color: #142F83;
+    font-weight: bold;
+}
+
+
+/* LOGIN FORM */
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+
+/* LOGIN BUTTON */
+.btnforlogin {
+    background-color: #142F83;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btnforlogin:hover {
+    background-color: #78BE20;
+    color: white;
+}
+
+
+/* SIGN UP LINK */
+.dacard a {
+    color: #142F83;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 576px) {
+
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .navbar-brand {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .navbar-brand img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .backhome {
+        font-size: 12px;
+    }
+
+    .dacard {
+        padding: 25px !important;
+    }
+
+}

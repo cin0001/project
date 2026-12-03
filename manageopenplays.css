@@ -1,0 +1,255 @@
+
+/* GENERAL PAGE */
+body {
+    background-color: #F7F8FA;
+    color: #142F55;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E6EAF0;
+    padding: 14px 0;
+}
+
+.backhome {
+    color: #142F55;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.backhome:hover {
+    color: #F28C28;
+}
+
+.adminlabel {
+    color: #F28C28;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* PAGE HEADING */
+.page-heading {
+    margin-bottom: 28px;
+}
+
+.smallheading {
+    color: #F28C28;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.page-heading h2 {
+    color: #142F55;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: #718096;
+    margin-bottom: 0;
+}
+
+
+/* OPEN PLAY CARDS */
+.card.sagame {
+    background-color: #FFFFFF;
+    border: 1px solid #E6EAF0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(20, 47, 85, 0.05);
+}
+
+.gamephoto {
+    position: relative;
+}
+
+.daimg1 {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.deletebutton {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 7px;
+    background-color: #F28C28;
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.deletebutton:hover {
+    background-color: #D97716;
+}
+
+.uploadphoto {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #FFFFFF;
+    color: #142F55;
+    border: 1px solid #E6EAF0;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(20, 47, 85, 0.08);
+}
+
+.uploadphoto input[type="file"] {
+    display: none;
+}
+
+.card-body.gameinfo {
+    padding: 20px;
+}
+
+.gameinfo .card-title {
+    color: #142F55;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.gameinfo .card-text {
+    color: #718096;
+    margin-bottom: 6px;
+}
+
+.gameinfo .details {
+    color: #718096;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+}
+
+.btn.joinka {
+    background-color: #F28C28;
+    border: none;
+    color: #FFFFFF;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 10px 14px;
+    border-radius: 7px;
+    transition: 0.2s;
+}
+
+.btn.joinka:hover {
+    background-color: #D97716;
+    color: #FFFFFF;
+}
+
+
+/* ELEGANT NAVY CREATE NEW OPEN PLAY CARD */
+.card.sagame.create-card,
+.card.sagame.create-card > .card-body,
+.card.sagame.create-card .card-body.gameinfo {
+    background-color: #142F55 !important;
+    color: #FFFFFF !important;
+    border-color: #203F6B !important;
+    border-radius: 12px;
+}
+
+.create-card .card-title {
+    color: #FFFFFF !important;
+    font-weight: bold;
+    border-bottom: 2px solid #F28C28 !important;
+    padding-bottom: 14px;
+}
+
+.create-card .form-label {
+    color: #FFFFFF !important;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.create-card .form-control,
+.create-card .form-select {
+    background-color: #F7F8FA !important;
+    border: 1px solid #DCE3EC !important;
+    border-radius: 7px;
+    padding: 11px 13px;
+    color: #142F55 !important;
+}
+
+.create-card .form-control::placeholder {
+    color: #8793A5 !important;
+}
+
+.create-card .form-control:focus,
+.create-card .form-select:focus {
+    background-color: #FFFFFF !important;
+    border-color: #F28C28 !important;
+    color: #142F55 !important;
+    box-shadow: 0 0 0 0.2rem rgba(242, 140, 40, 0.2) !important;
+}
+
+.create-card .btn.joinka {
+    background-color: #F28C28 !important;
+    color: #FFFFFF !important;
+    border: none;
+    font-weight: bold;
+}
+
+.create-card .btn.joinka:hover {
+    background-color: #D97716 !important;
+    color: #FFFFFF !important;
+}
+
+.time {
+    width: 100%;
+}
+
+
+/* DELETE MODAL */
+.delete-modal-content {
+    background-color: #FFFFFF;
+    color: #142F55;
+    border: 1px solid #E6EAF0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.delete-modal-header {
+    background-color: #FFFFFF;
+    color: #142F55;
+    border-bottom: 1px solid #E6EAF0;
+}
+
+.delete-modal-body {
+    color: #142F55;
+    padding: 20px;
+}
+
+.delete-modal-footer {
+    border-top: 1px solid #E6EAF0;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 576px) {
+
+    .card-body.gameinfo {
+        padding: 20px;
+    }
+
+    .page-heading h2 {
+        font-size: 24px;
+    }
+
+}

@@ -1,0 +1,373 @@
+body {
+    background-color: #F7F8FA;
+    color: #142F55;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #142F55;
+    padding: 14px 0;
+}
+
+.navbar-brand {
+    color: #FFFFFF;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-brand:hover {
+    color: #FFFFFF;
+}
+
+.navbar-brand img {
+    height: 36px;
+    width: auto;
+}
+
+.backhome {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.backhome:hover {
+    color: #F28C28;
+}
+
+.rental-container {
+    max-width: 1320px;
+    margin: 30px auto;
+    padding: 0 24px;
+}
+
+.court-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E6EAF0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(20, 47, 85, 0.05);
+}
+
+.court-image {
+    position: relative;
+    background-color: #E6EAF0;
+    height: 280px;
+    overflow: hidden;
+}
+
+.court-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.court-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background-color: #FFFFFF;
+    color: #142F55;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(20, 47, 85, 0.12);
+}
+
+.court-info {
+    padding: 22px 24px;
+}
+
+.venue-label {
+    color: #F28C28;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.court-info h3 {
+    color: #142F55;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.court-location {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.booking-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E6EAF0;
+    border-radius: 14px;
+    padding: 26px 28px;
+    box-shadow: 0 4px 14px rgba(20, 47, 85, 0.05);
+}
+
+.booking-tabs {
+    display: flex;
+    gap: 24px;
+    border-bottom: 1px solid #E6EAF0;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.booking-tabs a {
+    color: #718096;
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 12px;
+    margin-bottom: -13px;
+}
+
+.booking-tabs a.active {
+    color: #142F55;
+    font-weight: bold;
+    border-bottom: 2px solid #F28C28;
+}
+
+.booking-notice {
+    background-color: #FFF6EE;
+    border-left: 4px solid #F28C28;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 22px;
+}
+
+.booking-notice h6 {
+    color: #142F55;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.booking-notice p {
+    color: #4A5568;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.date-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.date-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.date-title h4 {
+    color: #142F55;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.todaybadge {
+    background-color: #142F55;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+.date-input-clean {
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    color: #142F55;
+}
+
+.datecheckbtn {
+    background-color: #FFFFFF;
+    color: #142F55;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    padding: 5px 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.datecheckbtn:hover {
+    border-color: #F28C28;
+    color: #F28C28;
+}
+
+.rental-matrix-table th.rental-court-col,
+.rental-matrix-table th.rental-time-col {
+    color: #718096;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    background-color: #F8FAFC;
+}
+
+.rental-court-label {
+    min-width: 110px;
+    color: #142F55;
+    background-color: #FFFFFF;
+}
+
+.rental-slot-cell {
+    min-width: 125px;
+    padding: 8px !important;
+}
+
+.slot {
+    border-radius: 8px;
+    padding: 12px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.slot.available,
+.slot.open {
+    background-color: #FFF6EE;
+    color: #C86A14;
+    border: 1px solid #F7C798;
+}
+
+.slot.available:hover,
+.slot.open:hover {
+    background-color: #FDE7D2;
+}
+
+.slot-checkbox:checked + .slot {
+    background-color: #142F55;
+    color: #FFFFFF;
+    border: 1px solid #142F55;
+}
+
+.slot.booked,
+.slot.booked:disabled,
+.slot.unavailable,
+.slot.unavailable:disabled {
+    background-color: #142F55 !important;
+    background: #142F55 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #142F55 !important;
+    opacity: 1 !important;
+    cursor: not-allowed !important;
+    box-shadow: none !important;
+}
+
+.booking-legend {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+    color: #718096;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #E6EAF0;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.available-dot {
+    background-color: #F28C28;
+}
+
+.selected-dot {
+    background-color: #142F55;
+}
+
+.booking-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 18px;
+}
+
+.booking-footer p {
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.continuebutton {
+    background-color: #D97716;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+.continuebutton:hover {
+    background-color: #B8600B;
+    color: #FFFFFF;
+}
+
+.cancelconfirmbtn {
+    background-color: #E6EAF0;
+    color: #142F55;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cancelconfirmbtn:hover {
+    background-color: #CBD5E1;
+    color: #142F55;
+}
+
+.confirm-modal-card {
+    border: 1px solid #E6EAF0;
+    border-radius: 14px;
+}
+
+@media (max-width: 576px) {
+
+    .booking-card {
+        padding: 20px 16px;
+    }
+
+    .court-image {
+        height: 220px;
+    }
+
+    .rental-container {
+        padding: 0 15px;
+    }
+
+    .rental-slot-cell {
+        min-width: 100px;
+    }
+
+    .booking-legend {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+}

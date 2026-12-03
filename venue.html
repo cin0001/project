@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Explore Venues | Pickleball Club</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="venue.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+
+            <a href="home.php" class="backhome">
+                &larr; Back to Home
+            </a>
+
+            <a class="navbar-brand" href="home.php">
+                <span class="bname">PICKLEBALL CLUB</span>
+                <img src="logo2.png" alt="Pickleball Club Logo">
+            </a>
+
+        </div>
+    </nav>
+
+
+    <section class="venue-header">
+
+        <div class="container">
+
+            <p class="section-tag">FIND YOUR NEXT GAME</p>
+
+            <h1>Explore Pickleball Venues</h1>
+
+            <p class="header-description">
+                Discover courts, explore different venues, and find the perfect
+                place for your next pickleball game.
+            </p>
+
+            <form class="venue-search" id="venueSearch">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search venue name..."
+                    aria-label="Search venue name"
+                >
+
+                <button type="submit">Search</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <main class="venue-section">
+
+        <div class="container">
+
+            <div class="results-heading">
+                <div>
+                    <p class="section-tag">AVAILABLE PLACES</p>
+                    <h2>Discover Venues</h2>
+                </div>
+
+                <span class="results-count" id="resultsCount">
+                    3 Venues
+                </span>
+            </div>
+
+
+            <div class="row g-4" id="venueList">
+
+                <div class="col-lg-4 col-md-6 venue-item" data-name="pickleball court">
+
+                    <div class="venue-card">
+
+                        <div class="venue-image">
+                            <img src="pic1.jpg" alt="Pickleball Court">
+
+                            <span class="venue-label">Pickleball Court</span>
+                        </div>
+
+                        <div class="venue-info">
+
+                            <h3>Pickleball Court</h3>
+
+                            <p>
+                                A place to enjoy your next pickleball game.
+                            </p>
+
+                            <a href="#" class="view-venue">
+                                View Venue <span>&rarr;</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 venue-item" data-name="pickleball arena">
+
+                    <div class="venue-card">
+
+                        <div class="venue-image">
+                            <img src="pic3.jpeg" alt="Pickleball Arena">
+
+                            <span class="venue-label">Sports Facility</span>
+                        </div>
+
+                        <div class="venue-info">
+
+                            <h3>Pickleball Arena</h3>
+
+                            <p>
+                                Explore a space designed for pickleball players.
+                            </p>
+
+                            <a href="#" class="view-venue">
+                                View Venue <span>&rarr;</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 venue-item" data-name="community pickleball court">
+
+                    <div class="venue-card">
+
+                        <div class="venue-image">
+                            <img src="pic5.jpg" alt="Community Pickleball Court">
+
+                            <span class="venue-label">Community Venue</span>
+                        </div>
+
+                        <div class="venue-info">
+
+                            <h3>Community Pickleball Court</h3>
+
+                            <p>
+                                Find a place to connect and play with others.
+                            </p>
+
+                            <a href="#" class="view-venue">
+                                View Venue <span>&rarr;</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="no-results" id="noResults" style="display: none;">
+
+                <h3>No venues found</h3>
+
+                <p>
+                    We couldn't find a venue matching your search.
+                    Try searching for another name.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="container text-center">
+
+            <h5>PICKLEBALL CLUB</h5>
+
+            <p>Find your court. Find your game.</p>
+
+            <div class="footer-links">
+                <a href="home.php">Home</a>
+                <a href="home.php#courts">Explore Courts</a>
+                <a href="home.php#open-plays">Open Plays</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 Pickleball Club. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script>
+
+        const searchForm = document.getElementById("venueSearch");
+        const searchInput = document.getElementById("searchInput");
+        const venueItems = document.querySelectorAll(".venue-item");
+        const resultsCount = document.getElementById("resultsCount");
+        const noResults = document.getElementById("noResults");
+
+        function filterVenues() {
+
+            const searchValue = searchInput.value.toLowerCase().trim();
+
+            let visibleCount = 0;
+
+            venueItems.forEach(function (venue) {
+
+                const venueName = venue.dataset.name.toLowerCase();
+
+                if (venueName.includes(searchValue)) {
+
+                    venue.style.display = "";
+                    visibleCount++;
+
+                } else {
+
+                    venue.style.display = "none";
+
+                }
+
+            });
+
+            resultsCount.textContent = visibleCount + " Venues";
+
+            noResults.style.display = visibleCount === 0 ? "block" : "none";
+
+        }
+
+        searchForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            filterVenues();
+        });
+
+        searchInput.addEventListener("input", filterVenues);
+
+    </script>
+
+</body>
+</html>

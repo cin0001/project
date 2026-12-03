@@ -1,0 +1,137 @@
+
+
+body {
+    background-color: #F7F8FA;
+    color: #142F55;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.backhome {
+    color: #142F55;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.backhome:hover {
+    color: #F28C28;
+}
+
+.adminlabel {
+    color: #F28C28;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+
+.management-link {
+    display: block;
+    text-decoration: none;
+    color: #142F55;
+    margin-bottom: 25px;
+}
+
+
+.management-card {
+    border: 1px solid #E6EAF0;
+    border-radius: 12px;
+    background-color: white;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.management-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(20, 47, 85, 0.10);
+}
+
+.management-card .card-body {
+    padding: 20px;
+}
+
+.management-card h4 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.management-card p {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+
+
+.card-photo {
+    width: 100%;
+    height: 110px;
+    background-color: #EEF1F5;
+    border-radius: 8px;
+}
+
+
+
+.venue-section {
+    text-align: center;
+}
+
+.venue-section h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.admin-subtitle {
+    color: #718096;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+
+.venue-photo {
+    width: 100%;
+    max-width: 450px;
+    height: 240px;
+    background-color: #E9EDF2;
+    border-radius: 12px;
+    margin: auto;
+}
+
+
+.change-photo {
+    display: inline-block;
+    margin-top: 15px;
+    color: #142F83;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.change-photo:hover {
+    color: #F28C28;
+}
+
+
+
+@media (max-width: 767px) {
+
+    .venue-section {
+        margin-top: 15px;
+    }
+
+    .venue-section h1 {
+        font-size: 50px;
+    }
+
+    .venue-photo {
+        height: 200px;
+    }
+
+}

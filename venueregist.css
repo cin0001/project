@@ -1,0 +1,276 @@
+
+/* GENERAL PAGE */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('venueregist.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #F7F8FA;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #0B2039;
+    padding: 12px 0;
+    width: 100%;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* BACK TO HOME */
+.backhome {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.backhome:hover {
+    color: #E5A875;
+}
+
+/* BRAND */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    margin: 0;
+}
+
+.bname {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar-brand img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* MAIN CONTENT */
+.registration-wrapper {
+    min-height: calc(100vh - 69px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px 7%;
+}
+
+/* HEADER */
+header {
+    color: white;
+    max-width: 550px;
+}
+
+.a1 {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 65px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.c1 {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* REGISTRATION CARD */
+.ungglass {
+    width: 100%;
+    max-width: 420px;
+    flex-shrink: 0;
+    background-color: rgba(7, 24, 45, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    margin: 0;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* FORM TITLE */
+.acc {
+    font-weight: bold;
+    font-size: 25px;
+    color: #FFFFFF;
+}
+
+.desc {
+    color: #E5EAF0;
+    margin-bottom: 25px;
+}
+
+/* FORM LABELS */
+.g1 {
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+/* INPUT FIELDS */
+.glassinput {
+    background-color: rgba(255, 255, 255, 0.88);
+    border: 1px solid transparent;
+    padding: 12px;
+    border-radius: 8px;
+    color: #142F55;
+}
+
+.glassinput:focus {
+    background-color: #FFFFFF;
+    border-color: #E5A875;
+    box-shadow: 0 0 0 3px rgba(229, 168, 117, 0.2);
+}
+
+/* REGISTER BUTTON */
+.button {
+    background-color: #C87945;
+    color: #FFFFFF;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background-color: #A95D32;
+    color: #FFFFFF;
+}
+
+/* LOGIN LINK */
+.login-text {
+    text-align: center;
+    color: #E5EAF0;
+    font-size: 14px;
+    margin-top: 22px;
+    margin-bottom: 0;
+}
+
+.login-text a {
+    color: #E5A875;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-text a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+    .registration-wrapper {
+        gap: 30px;
+        padding: 45px 5%;
+    }
+
+    header h1 {
+        font-size: 48px;
+    }
+
+    .c1 {
+        font-size: 16px;
+    }
+
+    .ungglass {
+        max-width: 390px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    .navbar .container {
+        padding: 0 20px;
+    }
+
+    .bname {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .navbar-brand img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .backhome {
+        font-size: 12px;
+    }
+
+    .registration-wrapper {
+        min-height: auto;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 55px 20px;
+        gap: 35px;
+    }
+
+    header {
+        margin: 0;
+    }
+
+    header h1 {
+        font-size: 45px;
+    }
+
+    .c1 {
+        font-size: 15px;
+    }
+
+    .ungglass {
+        max-width: 420px;
+        text-align: left;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 400px) {
+    .bname {
+        font-size: 11px;
+    }
+
+    .backhome {
+        font-size: 11px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    .ungglass {
+        padding: 22px !important;
+    }
+}

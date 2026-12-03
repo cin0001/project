@@ -1,0 +1,389 @@
+
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F7F8FA;
+    color: #142F55;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar {
+    background-color: #0B2039;
+    padding: 12px 0;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.backhome {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.backhome:hover {
+    color: #E5A875;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    text-decoration: none;
+}
+
+.bname {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar-brand img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+/* PAGE HEADER */
+.venue-header {
+    background-color: #FFFFFF;
+    padding: 65px 20px 60px;
+    text-align: center;
+    border-bottom: 1px solid #E8ECF1;
+}
+
+.section-tag {
+    color: #C87945;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.venue-header h1 {
+    font-size: 38px;
+    font-weight: 750;
+    color: #142F55;
+    margin-bottom: 15px;
+}
+
+.header-description {
+    color: #6F7D8D;
+    font-size: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+
+/* SEARCH BAR */
+.venue-search {
+    display: flex;
+    align-items: center;
+    max-width: 570px;
+    margin: 30px auto 0;
+    background-color: #FFFFFF;
+    border: 1px solid #DCE2E9;
+    border-radius: 50px;
+    padding: 6px;
+    box-shadow: 0 5px 20px rgba(20, 47, 85, 0.07);
+}
+
+.venue-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #142F55;
+    font-size: 14px;
+}
+
+.venue-search input::placeholder {
+    color: #98A2AE;
+}
+
+.venue-search button {
+    background-color: #C87945;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 27px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.venue-search button:hover {
+    background-color: #A95D32;
+}
+
+
+/* VENUE SECTION */
+.venue-section {
+    padding: 55px 0 85px;
+}
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.results-heading h2 {
+    font-size: 27px;
+    font-weight: 750;
+    margin: 0;
+    color: #142F55;
+}
+
+.results-heading .section-tag {
+    margin-bottom: 7px;
+}
+
+.results-count {
+    color: #6F7D8D;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E7ED;
+    border-radius: 30px;
+    padding: 9px 17px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* VENUE CARDS */
+.venue-card {
+    height: 100%;
+    background-color: #FFFFFF;
+    border: 1px solid #E8ECF1;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.venue-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(20, 47, 85, 0.10);
+}
+
+.venue-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background-color: #E9EDF2;
+}
+
+.venue-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.venue-card:hover .venue-image img {
+    transform: scale(1.04);
+}
+
+.venue-label {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    background-color: #FFFFFF;
+    color: #142F55;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* VENUE INFORMATION */
+.venue-info {
+    padding: 22px;
+}
+
+.venue-info h3 {
+    color: #142F55;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.venue-info p {
+    color: #788594;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.view-venue {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #C87945;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.view-venue:hover {
+    color: #142F55;
+    gap: 13px;
+}
+
+
+/* NO RESULTS */
+.no-results {
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 1px solid #E8ECF1;
+    border-radius: 14px;
+    padding: 55px 20px;
+    margin-top: 20px;
+}
+
+.no-results h3 {
+    color: #142F55;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.no-results p {
+    color: #788594;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* FOOTER */
+.footer {
+    background-color: #0B2039;
+    color: #FFFFFF;
+    padding: 40px 0 20px;
+}
+
+.footer h5 {
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #C7D0DA;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #FFFFFF;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #E5A875;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .venue-header {
+        padding: 45px 20px;
+    }
+
+    .venue-header h1 {
+        font-size: 29px;
+    }
+
+    .header-description {
+        font-size: 14px;
+    }
+
+    .results-heading h2 {
+        font-size: 22px;
+    }
+
+    .venue-image {
+        height: 200px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar .container {
+        padding: 0 18px;
+    }
+
+    .backhome {
+        font-size: 12px;
+    }
+
+    .bname {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .navbar-brand img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .venue-search input {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+    .venue-search button {
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+
+    .results-heading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .results-count {
+        font-size: 11px;
+        padding: 7px 11px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
